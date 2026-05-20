@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# logs
+*.log
+npm-debug.log*
+
+# environment
+.env
+.env.*
+
+# build
+dist/
+build/
+
+# coverage
+coverage/
+
+# vscode
+.vscode/
+
+# idea
+.idea/
+
+# mac/linux
+.DS_Store
+
+# typescript
+*.tsbuildinfo
