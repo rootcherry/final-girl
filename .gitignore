@@ -17,7 +17,8 @@ build/
 coverage/
 
 # vscode
-.vscode/
+.vscode/*
+!.vscode/settings.json
 
 # idea
 .idea/
@@ -27,3 +28,5 @@ coverage/
 
 # typescript
 *.tsbuildinfo
+
+.notes/
