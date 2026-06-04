@@ -1,18 +1,11 @@
 import { FastifyInstance } from "fastify";
 
+import { MovieService } from "../services/movie.service";
+
+const movieService = new MovieService();
+
 export async function moviesRoutes(app: FastifyInstance) {
   app.get("/movies", async () => {
-    return [
-      {
-        id: 1,
-        title: "Scream",
-        year: 1996,
-      },
-      {
-        id: 2,
-        title: "Halloween",
-        year: 1978,
-      },
-    ];
+    return movieService.list();
   });
 }
