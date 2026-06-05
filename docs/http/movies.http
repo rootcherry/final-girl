@@ -3,3 +3,11 @@ GET http://localhost:3333/health
 ###
 
 GET http://localhost:3333/movies
+
+###
+
+GET http://localhost:3333/movies/1
+
+###
+
+GET http://localhost:3333/movies/999
